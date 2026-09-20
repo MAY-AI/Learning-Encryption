@@ -1,0 +1,7 @@
+Test message here!
+
+You can view the encrypted message in "./my_message_encrypted"!
+
+You can viw the decrypted message in "./my_message_encrypted"!
+
+This is not a safe encryption method, but is intead intended to give a brief template on how one could go about encryption!
